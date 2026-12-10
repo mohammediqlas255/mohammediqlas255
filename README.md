@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi there, I'm Mohammed Iqlas 👋
 
-<!--
-**mohammediqlas255/mohammediqlas255** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) @ Dayananda Sagar University, Bengaluru (Class of 2027)
+🔭 Focus Areas: Agentic AI, GenAI Engineering, Computer Vision, & Data Analytics
 
-Here are some ideas to get you started:
+🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Languages: Python, SQL, JavaScript, HTML/CSS
+• AI & Machine Learning: PyTorch, YOLOv8, LangGraph, RAG, Scikit-Learn
+• Data & Backend: Pandas, NumPy, Matplotlib, Streamlit, Flask, Excel
+
+🚀 Featured Projects
+
+• Multi-Agent Scientific Research Assistant: Automated literature synthesis and research workflow using LangGraph and RAG.
+• IntelliSignal: Traffic signal optimization system powered by Reinforcement Learning.
+• Real-Time Helmet Detection & ANPR: Computer vision pipeline using YOLOv8 and OCR for automated safety enforcement.
+• Rural Eye Screening AI Assistant: Deep learning classification (Normal, Cataract, Pterygium) integrated with a telemedicine web app.
+📫 Connect with me: LinkedIn | 📧 [linkedin.com/in/mohammed-iqlas-5076122ba ]
